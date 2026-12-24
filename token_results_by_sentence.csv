@@ -1,0 +1,201 @@
+tokenizer,sentence_no,language,sentence,tokens
+GPT-4 (cl100k),1,English,Is cataract surgery covered under my health insurance policy?,12
+GPT-4 (cl100k),2,English,How much income tax will I pay under the new tax regime?,13
+GPT-4 (cl100k),3,English,My train ticket is on the waiting list. Will it get confirmed?,14
+GPT-4 (cl100k),4,English,"I sent 500 rupees through UPI, but the money did not reach the shopkeeper.",20
+GPT-4 (cl100k),5,English,Please explain the difference between a fixed deposit and a mutual fund in simple words.,16
+GPT-4 (cl100k),6,English,What documents do I need to apply for a passport?,11
+GPT-4 (cl100k),7,English,My flight is delayed by three hours. Can I get a refund?,14
+GPT-4 (cl100k),8,English,Suggest a healthy breakfast that I can make in ten minutes.,13
+GPT-4 (cl100k),9,English,My electricity bill is much higher this month. What could be the reason?,15
+GPT-4 (cl100k),10,English,Write a polite message to my landlord asking him to fix the water leak.,15
+GPT-4 (cl100k),1,Hinglish,Kya meri health insurance policy mein cataract surgery cover hoti hai?,17
+GPT-4 (cl100k),2,Hinglish,New tax regime mein mujhe kitna income tax dena hoga?,15
+GPT-4 (cl100k),3,Hinglish,Mera train ticket waiting list mein hai. Kya yeh confirm ho jayega?,19
+GPT-4 (cl100k),4,Hinglish,"Maine UPI se 500 rupaye bheje, lekin paise dukaandaar tak nahi pahunche.",29
+GPT-4 (cl100k),5,Hinglish,Please simple words mein fixed deposit aur mutual fund ka difference samjhaiye.,16
+GPT-4 (cl100k),6,Hinglish,Passport ke liye apply karne ke liye mujhe kaun se documents chahiye?,21
+GPT-4 (cl100k),7,Hinglish,Meri flight teen ghante late hai. Kya mujhe refund mil sakta hai?,19
+GPT-4 (cl100k),8,Hinglish,Koi aisa healthy breakfast batao jo main das minute mein bana sakun.,19
+GPT-4 (cl100k),9,Hinglish,Is mahine mera bijli ka bill bahut zyada aaya hai. Iski kya wajah ho sakti hai?,31
+GPT-4 (cl100k),10,Hinglish,Landlord ko water leakage theek karwane ke liye ek polite message likho.,19
+GPT-4 (cl100k),1,Hindi,क्या मेरी स्वास्थ्य बीमा पॉलिसी में मोतियाबिंद की सर्जरी कवर होती है?,63
+GPT-4 (cl100k),2,Hindi,नई कर व्यवस्था में मुझे कितना आयकर देना होगा?,45
+GPT-4 (cl100k),3,Hindi,मेरा ट्रेन टिकट वेटिंग लिस्ट में है। क्या यह कन्फर्म हो जाएगा?,61
+GPT-4 (cl100k),4,Hindi,"मैंने UPI से 500 रुपये भेजे, लेकिन पैसे दुकानदार तक नहीं पहुंचे।",63
+GPT-4 (cl100k),5,Hindi,कृपया आसान शब्दों में फिक्स्ड डिपॉज़िट और म्यूचुअल फंड का अंतर समझाइए।,80
+GPT-4 (cl100k),6,Hindi,पासपोर्ट के लिए आवेदन करने के लिए मुझे कौन से दस्तावेज़ चाहिए?,60
+GPT-4 (cl100k),7,Hindi,मेरी फ्लाइट तीन घंटे लेट है। क्या मुझे रिफंड मिल सकता है?,58
+GPT-4 (cl100k),8,Hindi,कोई ऐसा सेहतमंद नाश्ता बताइए जो मैं दस मिनट में बना सकूं।,59
+GPT-4 (cl100k),9,Hindi,इस महीने मेरा बिजली का बिल बहुत ज़्यादा आया है। इसकी क्या वजह हो सकती है?,73
+GPT-4 (cl100k),10,Hindi,मकान मालिक को पानी का रिसाव ठीक करवाने के लिए एक विनम्र संदेश लिखिए।,63
+GPT-4 (cl100k),1,Tamil,என் மருத்துவக் காப்பீட்டுத் திட்டத்தில் கண்புரை அறுவை சிகிச்சை அடங்குமா?,95
+GPT-4 (cl100k),2,Tamil,புதிய வரி முறையில் நான் எவ்வளவு வருமான வரி செலுத்த வேண்டும்?,82
+GPT-4 (cl100k),3,Tamil,என் ரயில் டிக்கெட் காத்திருப்புப் பட்டியலில் உள்ளது. அது உறுதியாகுமா?,89
+GPT-4 (cl100k),4,Tamil,"நான் UPI மூலம் 500 ரூபாய் அனுப்பினேன், ஆனால் பணம் கடைக்காரருக்குச் சென்று சேரவில்லை.",113
+GPT-4 (cl100k),5,Tamil,நிலை வைப்புக்கும் பரஸ்பர நிதிக்கும் உள்ள வேறுபாட்டை எளிய சொற்களில் விளக்குங்கள்.,104
+GPT-4 (cl100k),6,Tamil,கடவுச்சீட்டுக்கு விண்ணப்பிக்க எனக்கு என்னென்ன ஆவணங்கள் தேவை?,80
+GPT-4 (cl100k),7,Tamil,என் விமானம் மூன்று மணி நேரம் தாமதமாகிறது. எனக்குப் பணம் திரும்பக் கிடைக்குமா?,106
+GPT-4 (cl100k),8,Tamil,பத்து நிமிடத்தில் செய்யக்கூடிய ஆரோக்கியமான காலை உணவைப் பரிந்துரைக்கவும்.,99
+GPT-4 (cl100k),9,Tamil,இந்த மாதம் என் மின்சாரக் கட்டணம் மிக அதிகமாக வந்துள்ளது. இதற்கு என்ன காரணமாக இருக்கலாம்?,121
+GPT-4 (cl100k),10,Tamil,தண்ணீர் கசிவைச் சரிசெய்யுமாறு என் வீட்டு உரிமையாளருக்கு ஒரு மரியாதையான செய்தி எழுதுங்கள்.,126
+GPT-4o (o200k),1,English,Is cataract surgery covered under my health insurance policy?,11
+GPT-4o (o200k),2,English,How much income tax will I pay under the new tax regime?,13
+GPT-4o (o200k),3,English,My train ticket is on the waiting list. Will it get confirmed?,14
+GPT-4o (o200k),4,English,"I sent 500 rupees through UPI, but the money did not reach the shopkeeper.",20
+GPT-4o (o200k),5,English,Please explain the difference between a fixed deposit and a mutual fund in simple words.,16
+GPT-4o (o200k),6,English,What documents do I need to apply for a passport?,11
+GPT-4o (o200k),7,English,My flight is delayed by three hours. Can I get a refund?,14
+GPT-4o (o200k),8,English,Suggest a healthy breakfast that I can make in ten minutes.,12
+GPT-4o (o200k),9,English,My electricity bill is much higher this month. What could be the reason?,15
+GPT-4o (o200k),10,English,Write a polite message to my landlord asking him to fix the water leak.,15
+GPT-4o (o200k),1,Hinglish,Kya meri health insurance policy mein cataract surgery cover hoti hai?,15
+GPT-4o (o200k),2,Hinglish,New tax regime mein mujhe kitna income tax dena hoga?,15
+GPT-4o (o200k),3,Hinglish,Mera train ticket waiting list mein hai. Kya yeh confirm ho jayega?,18
+GPT-4o (o200k),4,Hinglish,"Maine UPI se 500 rupaye bheje, lekin paise dukaandaar tak nahi pahunche.",26
+GPT-4o (o200k),5,Hinglish,Please simple words mein fixed deposit aur mutual fund ka difference samjhaiye.,16
+GPT-4o (o200k),6,Hinglish,Passport ke liye apply karne ke liye mujhe kaun se documents chahiye?,20
+GPT-4o (o200k),7,Hinglish,Meri flight teen ghante late hai. Kya mujhe refund mil sakta hai?,19
+GPT-4o (o200k),8,Hinglish,Koi aisa healthy breakfast batao jo main das minute mein bana sakun.,17
+GPT-4o (o200k),9,Hinglish,Is mahine mera bijli ka bill bahut zyada aaya hai. Iski kya wajah ho sakti hai?,25
+GPT-4o (o200k),10,Hinglish,Landlord ko water leakage theek karwane ke liye ek polite message likho.,18
+GPT-4o (o200k),1,Hindi,क्या मेरी स्वास्थ्य बीमा पॉलिसी में मोतियाबिंद की सर्जरी कवर होती है?,24
+GPT-4o (o200k),2,Hindi,नई कर व्यवस्था में मुझे कितना आयकर देना होगा?,11
+GPT-4o (o200k),3,Hindi,मेरा ट्रेन टिकट वेटिंग लिस्ट में है। क्या यह कन्फर्म हो जाएगा?,21
+GPT-4o (o200k),4,Hindi,"मैंने UPI से 500 रुपये भेजे, लेकिन पैसे दुकानदार तक नहीं पहुंचे।",19
+GPT-4o (o200k),5,Hindi,कृपया आसान शब्दों में फिक्स्ड डिपॉज़िट और म्यूचुअल फंड का अंतर समझाइए।,30
+GPT-4o (o200k),6,Hindi,पासपोर्ट के लिए आवेदन करने के लिए मुझे कौन से दस्तावेज़ चाहिए?,18
+GPT-4o (o200k),7,Hindi,मेरी फ्लाइट तीन घंटे लेट है। क्या मुझे रिफंड मिल सकता है?,19
+GPT-4o (o200k),8,Hindi,कोई ऐसा सेहतमंद नाश्ता बताइए जो मैं दस मिनट में बना सकूं।,22
+GPT-4o (o200k),9,Hindi,इस महीने मेरा बिजली का बिल बहुत ज़्यादा आया है। इसकी क्या वजह हो सकती है?,20
+GPT-4o (o200k),10,Hindi,मकान मालिक को पानी का रिसाव ठीक करवाने के लिए एक विनम्र संदेश लिखिए।,22
+GPT-4o (o200k),1,Tamil,என் மருத்துவக் காப்பீட்டுத் திட்டத்தில் கண்புரை அறுவை சிகிச்சை அடங்குமா?,26
+GPT-4o (o200k),2,Tamil,புதிய வரி முறையில் நான் எவ்வளவு வருமான வரி செலுத்த வேண்டும்?,19
+GPT-4o (o200k),3,Tamil,என் ரயில் டிக்கெட் காத்திருப்புப் பட்டியலில் உள்ளது. அது உறுதியாகுமா?,25
+GPT-4o (o200k),4,Tamil,"நான் UPI மூலம் 500 ரூபாய் அனுப்பினேன், ஆனால் பணம் கடைக்காரருக்குச் சென்று சேரவில்லை.",29
+GPT-4o (o200k),5,Tamil,நிலை வைப்புக்கும் பரஸ்பர நிதிக்கும் உள்ள வேறுபாட்டை எளிய சொற்களில் விளக்குங்கள்.,28
+GPT-4o (o200k),6,Tamil,கடவுச்சீட்டுக்கு விண்ணப்பிக்க எனக்கு என்னென்ன ஆவணங்கள் தேவை?,24
+GPT-4o (o200k),7,Tamil,என் விமானம் மூன்று மணி நேரம் தாமதமாகிறது. எனக்குப் பணம் திரும்பக் கிடைக்குமா?,29
+GPT-4o (o200k),8,Tamil,பத்து நிமிடத்தில் செய்யக்கூடிய ஆரோக்கியமான காலை உணவைப் பரிந்துரைக்கவும்.,24
+GPT-4o (o200k),9,Tamil,இந்த மாதம் என் மின்சாரக் கட்டணம் மிக அதிகமாக வந்துள்ளது. இதற்கு என்ன காரணமாக இருக்கலாம்?,25
+GPT-4o (o200k),10,Tamil,தண்ணீர் கசிவைச் சரிசெய்யுமாறு என் வீட்டு உரிமையாளருக்கு ஒரு மரியாதையான செய்தி எழுதுங்கள்.,32
+Qwen3,1,English,Is cataract surgery covered under my health insurance policy?,12
+Qwen3,2,English,How much income tax will I pay under the new tax regime?,13
+Qwen3,3,English,My train ticket is on the waiting list. Will it get confirmed?,14
+Qwen3,4,English,"I sent 500 rupees through UPI, but the money did not reach the shopkeeper.",22
+Qwen3,5,English,Please explain the difference between a fixed deposit and a mutual fund in simple words.,16
+Qwen3,6,English,What documents do I need to apply for a passport?,11
+Qwen3,7,English,My flight is delayed by three hours. Can I get a refund?,14
+Qwen3,8,English,Suggest a healthy breakfast that I can make in ten minutes.,13
+Qwen3,9,English,My electricity bill is much higher this month. What could be the reason?,15
+Qwen3,10,English,Write a polite message to my landlord asking him to fix the water leak.,15
+Qwen3,1,Hinglish,Kya meri health insurance policy mein cataract surgery cover hoti hai?,17
+Qwen3,2,Hinglish,New tax regime mein mujhe kitna income tax dena hoga?,15
+Qwen3,3,Hinglish,Mera train ticket waiting list mein hai. Kya yeh confirm ho jayega?,19
+Qwen3,4,Hinglish,"Maine UPI se 500 rupaye bheje, lekin paise dukaandaar tak nahi pahunche.",31
+Qwen3,5,Hinglish,Please simple words mein fixed deposit aur mutual fund ka difference samjhaiye.,16
+Qwen3,6,Hinglish,Passport ke liye apply karne ke liye mujhe kaun se documents chahiye?,21
+Qwen3,7,Hinglish,Meri flight teen ghante late hai. Kya mujhe refund mil sakta hai?,19
+Qwen3,8,Hinglish,Koi aisa healthy breakfast batao jo main das minute mein bana sakun.,19
+Qwen3,9,Hinglish,Is mahine mera bijli ka bill bahut zyada aaya hai. Iski kya wajah ho sakti hai?,31
+Qwen3,10,Hinglish,Landlord ko water leakage theek karwane ke liye ek polite message likho.,19
+Qwen3,1,Hindi,क्या मेरी स्वास्थ्य बीमा पॉलिसी में मोतियाबिंद की सर्जरी कवर होती है?,61
+Qwen3,2,Hindi,नई कर व्यवस्था में मुझे कितना आयकर देना होगा?,40
+Qwen3,3,Hindi,मेरा ट्रेन टिकट वेटिंग लिस्ट में है। क्या यह कन्फर्म हो जाएगा?,57
+Qwen3,4,Hindi,"मैंने UPI से 500 रुपये भेजे, लेकिन पैसे दुकानदार तक नहीं पहुंचे।",61
+Qwen3,5,Hindi,कृपया आसान शब्दों में फिक्स्ड डिपॉज़िट और म्यूचुअल फंड का अंतर समझाइए।,70
+Qwen3,6,Hindi,पासपोर्ट के लिए आवेदन करने के लिए मुझे कौन से दस्तावेज़ चाहिए?,58
+Qwen3,7,Hindi,मेरी फ्लाइट तीन घंटे लेट है। क्या मुझे रिफंड मिल सकता है?,53
+Qwen3,8,Hindi,कोई ऐसा सेहतमंद नाश्ता बताइए जो मैं दस मिनट में बना सकूं।,54
+Qwen3,9,Hindi,इस महीने मेरा बिजली का बिल बहुत ज़्यादा आया है। इसकी क्या वजह हो सकती है?,68
+Qwen3,10,Hindi,मकान मालिक को पानी का रिसाव ठीक करवाने के लिए एक विनम्र संदेश लिखिए।,60
+Qwen3,1,Tamil,என் மருத்துவக் காப்பீட்டுத் திட்டத்தில் கண்புரை அறுவை சிகிச்சை அடங்குமா?,79
+Qwen3,2,Tamil,புதிய வரி முறையில் நான் எவ்வளவு வருமான வரி செலுத்த வேண்டும்?,65
+Qwen3,3,Tamil,என் ரயில் டிக்கெட் காத்திருப்புப் பட்டியலில் உள்ளது. அது உறுதியாகுமா?,73
+Qwen3,4,Tamil,"நான் UPI மூலம் 500 ரூபாய் அனுப்பினேன், ஆனால் பணம் கடைக்காரருக்குச் சென்று சேரவில்லை.",94
+Qwen3,5,Tamil,நிலை வைப்புக்கும் பரஸ்பர நிதிக்கும் உள்ள வேறுபாட்டை எளிய சொற்களில் விளக்குங்கள்.,88
+Qwen3,6,Tamil,கடவுச்சீட்டுக்கு விண்ணப்பிக்க எனக்கு என்னென்ன ஆவணங்கள் தேவை?,65
+Qwen3,7,Tamil,என் விமானம் மூன்று மணி நேரம் தாமதமாகிறது. எனக்குப் பணம் திரும்பக் கிடைக்குமா?,84
+Qwen3,8,Tamil,பத்து நிமிடத்தில் செய்யக்கூடிய ஆரோக்கியமான காலை உணவைப் பரிந்துரைக்கவும்.,80
+Qwen3,9,Tamil,இந்த மாதம் என் மின்சாரக் கட்டணம் மிக அதிகமாக வந்துள்ளது. இதற்கு என்ன காரணமாக இருக்கலாம்?,96
+Qwen3,10,Tamil,தண்ணீர் கசிவைச் சரிசெய்யுமாறு என் வீட்டு உரிமையாளருக்கு ஒரு மரியாதையான செய்தி எழுதுங்கள்.,101
+Mistral 7B,1,English,Is cataract surgery covered under my health insurance policy?,12
+Mistral 7B,2,English,How much income tax will I pay under the new tax regime?,13
+Mistral 7B,3,English,My train ticket is on the waiting list. Will it get confirmed?,14
+Mistral 7B,4,English,"I sent 500 rupees through UPI, but the money did not reach the shopkeeper.",23
+Mistral 7B,5,English,Please explain the difference between a fixed deposit and a mutual fund in simple words.,16
+Mistral 7B,6,English,What documents do I need to apply for a passport?,12
+Mistral 7B,7,English,My flight is delayed by three hours. Can I get a refund?,14
+Mistral 7B,8,English,Suggest a healthy breakfast that I can make in ten minutes.,13
+Mistral 7B,9,English,My electricity bill is much higher this month. What could be the reason?,15
+Mistral 7B,10,English,Write a polite message to my landlord asking him to fix the water leak.,16
+Mistral 7B,1,Hinglish,Kya meri health insurance policy mein cataract surgery cover hoti hai?,19
+Mistral 7B,2,Hinglish,New tax regime mein mujhe kitna income tax dena hoga?,16
+Mistral 7B,3,Hinglish,Mera train ticket waiting list mein hai. Kya yeh confirm ho jayega?,21
+Mistral 7B,4,Hinglish,"Maine UPI se 500 rupaye bheje, lekin paise dukaandaar tak nahi pahunche.",31
+Mistral 7B,5,Hinglish,Please simple words mein fixed deposit aur mutual fund ka difference samjhaiye.,18
+Mistral 7B,6,Hinglish,Passport ke liye apply karne ke liye mujhe kaun se documents chahiye?,22
+Mistral 7B,7,Hinglish,Meri flight teen ghante late hai. Kya mujhe refund mil sakta hai?,23
+Mistral 7B,8,Hinglish,Koi aisa healthy breakfast batao jo main das minute mein bana sakun.,21
+Mistral 7B,9,Hinglish,Is mahine mera bijli ka bill bahut zyada aaya hai. Iski kya wajah ho sakti hai?,35
+Mistral 7B,10,Hinglish,Landlord ko water leakage theek karwane ke liye ek polite message likho.,20
+Mistral 7B,1,Hindi,क्या मेरी स्वास्थ्य बीमा पॉलिसी में मोतियाबिंद की सर्जरी कवर होती है?,72
+Mistral 7B,2,Hindi,नई कर व्यवस्था में मुझे कितना आयकर देना होगा?,48
+Mistral 7B,3,Hindi,मेरा ट्रेन टिकट वेटिंग लिस्ट में है। क्या यह कन्फर्म हो जाएगा?,63
+Mistral 7B,4,Hindi,"मैंने UPI से 500 रुपये भेजे, लेकिन पैसे दुकानदार तक नहीं पहुंचे।",63
+Mistral 7B,5,Hindi,कृपया आसान शब्दों में फिक्स्ड डिपॉज़िट और म्यूचुअल फंड का अंतर समझाइए।,79
+Mistral 7B,6,Hindi,पासपोर्ट के लिए आवेदन करने के लिए मुझे कौन से दस्तावेज़ चाहिए?,67
+Mistral 7B,7,Hindi,मेरी फ्लाइट तीन घंटे लेट है। क्या मुझे रिफंड मिल सकता है?,62
+Mistral 7B,8,Hindi,कोई ऐसा सेहतमंद नाश्ता बताइए जो मैं दस मिनट में बना सकूं।,60
+Mistral 7B,9,Hindi,इस महीने मेरा बिजली का बिल बहुत ज़्यादा आया है। इसकी क्या वजह हो सकती है?,74
+Mistral 7B,10,Hindi,मकान मालिक को पानी का रिसाव ठीक करवाने के लिए एक विनम्र संदेश लिखिए।,71
+Mistral 7B,1,Tamil,என் மருத்துவக் காப்பீட்டுத் திட்டத்தில் கண்புரை அறுவை சிகிச்சை அடங்குமா?,83
+Mistral 7B,2,Tamil,புதிய வரி முறையில் நான் எவ்வளவு வருமான வரி செலுத்த வேண்டும்?,63
+Mistral 7B,3,Tamil,என் ரயில் டிக்கெட் காத்திருப்புப் பட்டியலில் உள்ளது. அது உறுதியாகுமா?,78
+Mistral 7B,4,Tamil,"நான் UPI மூலம் 500 ரூபாய் அனுப்பினேன், ஆனால் பணம் கடைக்காரருக்குச் சென்று சேரவில்லை.",91
+Mistral 7B,5,Tamil,நிலை வைப்புக்கும் பரஸ்பர நிதிக்கும் உள்ள வேறுபாட்டை எளிய சொற்களில் விளக்குங்கள்.,91
+Mistral 7B,6,Tamil,கடவுச்சீட்டுக்கு விண்ணப்பிக்க எனக்கு என்னென்ன ஆவணங்கள் தேவை?,71
+Mistral 7B,7,Tamil,என் விமானம் மூன்று மணி நேரம் தாமதமாகிறது. எனக்குப் பணம் திரும்பக் கிடைக்குமா?,84
+Mistral 7B,8,Tamil,பத்து நிமிடத்தில் செய்யக்கூடிய ஆரோக்கியமான காலை உணவைப் பரிந்துரைக்கவும்.,81
+Mistral 7B,9,Tamil,இந்த மாதம் என் மின்சாரக் கட்டணம் மிக அதிகமாக வந்துள்ளது. இதற்கு என்ன காரணமாக இருக்கலாம்?,101
+Mistral 7B,10,Tamil,தண்ணீர் கசிவைச் சரிசெய்யுமாறு என் வீட்டு உரிமையாளருக்கு ஒரு மரியாதையான செய்தி எழுதுங்கள்.,106
+Sarvam-1 (Indian),1,English,Is cataract surgery covered under my health insurance policy?,12
+Sarvam-1 (Indian),2,English,How much income tax will I pay under the new tax regime?,13
+Sarvam-1 (Indian),3,English,My train ticket is on the waiting list. Will it get confirmed?,15
+Sarvam-1 (Indian),4,English,"I sent 500 rupees through UPI, but the money did not reach the shopkeeper.",24
+Sarvam-1 (Indian),5,English,Please explain the difference between a fixed deposit and a mutual fund in simple words.,17
+Sarvam-1 (Indian),6,English,What documents do I need to apply for a passport?,12
+Sarvam-1 (Indian),7,English,My flight is delayed by three hours. Can I get a refund?,16
+Sarvam-1 (Indian),8,English,Suggest a healthy breakfast that I can make in ten minutes.,13
+Sarvam-1 (Indian),9,English,My electricity bill is much higher this month. What could be the reason?,15
+Sarvam-1 (Indian),10,English,Write a polite message to my landlord asking him to fix the water leak.,18
+Sarvam-1 (Indian),1,Hinglish,Kya meri health insurance policy mein cataract surgery cover hoti hai?,19
+Sarvam-1 (Indian),2,Hinglish,New tax regime mein mujhe kitna income tax dena hoga?,18
+Sarvam-1 (Indian),3,Hinglish,Mera train ticket waiting list mein hai. Kya yeh confirm ho jayega?,23
+Sarvam-1 (Indian),4,Hinglish,"Maine UPI se 500 rupaye bheje, lekin paise dukaandaar tak nahi pahunche.",38
+Sarvam-1 (Indian),5,Hinglish,Please simple words mein fixed deposit aur mutual fund ka difference samjhaiye.,22
+Sarvam-1 (Indian),6,Hinglish,Passport ke liye apply karne ke liye mujhe kaun se documents chahiye?,28
+Sarvam-1 (Indian),7,Hinglish,Meri flight teen ghante late hai. Kya mujhe refund mil sakta hai?,27
+Sarvam-1 (Indian),8,Hinglish,Koi aisa healthy breakfast batao jo main das minute mein bana sakun.,22
+Sarvam-1 (Indian),9,Hinglish,Is mahine mera bijli ka bill bahut zyada aaya hai. Iski kya wajah ho sakti hai?,38
+Sarvam-1 (Indian),10,Hinglish,Landlord ko water leakage theek karwane ke liye ek polite message likho.,27
+Sarvam-1 (Indian),1,Hindi,क्या मेरी स्वास्थ्य बीमा पॉलिसी में मोतियाबिंद की सर्जरी कवर होती है?,18
+Sarvam-1 (Indian),2,Hindi,नई कर व्यवस्था में मुझे कितना आयकर देना होगा?,11
+Sarvam-1 (Indian),3,Hindi,मेरा ट्रेन टिकट वेटिंग लिस्ट में है। क्या यह कन्फर्म हो जाएगा?,17
+Sarvam-1 (Indian),4,Hindi,"मैंने UPI से 500 रुपये भेजे, लेकिन पैसे दुकानदार तक नहीं पहुंचे।",19
+Sarvam-1 (Indian),5,Hindi,कृपया आसान शब्दों में फिक्स्ड डिपॉज़िट और म्यूचुअल फंड का अंतर समझाइए।,23
+Sarvam-1 (Indian),6,Hindi,पासपोर्ट के लिए आवेदन करने के लिए मुझे कौन से दस्तावेज़ चाहिए?,15
+Sarvam-1 (Indian),7,Hindi,मेरी फ्लाइट तीन घंटे लेट है। क्या मुझे रिफंड मिल सकता है?,16
+Sarvam-1 (Indian),8,Hindi,कोई ऐसा सेहतमंद नाश्ता बताइए जो मैं दस मिनट में बना सकूं।,19
+Sarvam-1 (Indian),9,Hindi,इस महीने मेरा बिजली का बिल बहुत ज़्यादा आया है। इसकी क्या वजह हो सकती है?,20
+Sarvam-1 (Indian),10,Hindi,मकान मालिक को पानी का रिसाव ठीक करवाने के लिए एक विनम्र संदेश लिखिए।,19
+Sarvam-1 (Indian),1,Tamil,என் மருத்துவக் காப்பீட்டுத் திட்டத்தில் கண்புரை அறுவை சிகிச்சை அடங்குமா?,18
+Sarvam-1 (Indian),2,Tamil,புதிய வரி முறையில் நான் எவ்வளவு வருமான வரி செலுத்த வேண்டும்?,10
+Sarvam-1 (Indian),3,Tamil,என் ரயில் டிக்கெட் காத்திருப்புப் பட்டியலில் உள்ளது. அது உறுதியாகுமா?,15
+Sarvam-1 (Indian),4,Tamil,"நான் UPI மூலம் 500 ரூபாய் அனுப்பினேன், ஆனால் பணம் கடைக்காரருக்குச் சென்று சேரவில்லை.",25
+Sarvam-1 (Indian),5,Tamil,நிலை வைப்புக்கும் பரஸ்பர நிதிக்கும் உள்ள வேறுபாட்டை எளிய சொற்களில் விளக்குங்கள்.,20
+Sarvam-1 (Indian),6,Tamil,கடவுச்சீட்டுக்கு விண்ணப்பிக்க எனக்கு என்னென்ன ஆவணங்கள் தேவை?,16
+Sarvam-1 (Indian),7,Tamil,என் விமானம் மூன்று மணி நேரம் தாமதமாகிறது. எனக்குப் பணம் திரும்பக் கிடைக்குமா?,18
+Sarvam-1 (Indian),8,Tamil,பத்து நிமிடத்தில் செய்யக்கூடிய ஆரோக்கியமான காலை உணவைப் பரிந்துரைக்கவும்.,13
+Sarvam-1 (Indian),9,Tamil,இந்த மாதம் என் மின்சாரக் கட்டணம் மிக அதிகமாக வந்துள்ளது. இதற்கு என்ன காரணமாக இருக்கலாம்?,17
+Sarvam-1 (Indian),10,Tamil,தண்ணீர் கசிவைச் சரிசெய்யுமாறு என் வீட்டு உரிமையாளருக்கு ஒரு மரியாதையான செய்தி எழுதுங்கள்.,20

@@ -1,0 +1,21 @@
+tokenizer,language,total_tokens,ratio_vs_english
+GPT-4 (cl100k),English,143,1.0
+GPT-4 (cl100k),Hinglish,205,1.43
+GPT-4 (cl100k),Hindi,625,4.37
+GPT-4 (cl100k),Tamil,1015,7.1
+GPT-4o (o200k),English,141,1.0
+GPT-4o (o200k),Hinglish,189,1.34
+GPT-4o (o200k),Hindi,206,1.46
+GPT-4o (o200k),Tamil,261,1.85
+Qwen3,English,145,1.0
+Qwen3,Hinglish,207,1.43
+Qwen3,Hindi,582,4.01
+Qwen3,Tamil,825,5.69
+Mistral 7B,English,148,1.0
+Mistral 7B,Hinglish,226,1.53
+Mistral 7B,Hindi,659,4.45
+Mistral 7B,Tamil,849,5.74
+Sarvam-1 (Indian),English,155,1.0
+Sarvam-1 (Indian),Hinglish,262,1.69
+Sarvam-1 (Indian),Hindi,177,1.14
+Sarvam-1 (Indian),Tamil,172,1.11
